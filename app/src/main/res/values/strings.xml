@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Glass Enabler</string>
+    <string name="intro">Enables Soft Light Glass and Stacked Recents on HyperOS 4. Requires active temporary root, and superuser access for this app in KernelSU Manager.</string>
+    <string name="enable">Enable Glass</string>
+    <string name="refresh">Check status</string>
+    <string name="restore">Restore original values</string>
+    <string name="open_ksu">Open KernelSU Manager</string>
+    <string name="open_display">Open display settings</string>
+    <string name="working">Working…</string>
+    <string name="no_root">Root is not available.\n\n1. Run temporary root (Shark-en).\n2. Allow Glass Enabler as superuser in KernelSU Manager.\n3. Try again.\n\nTemporary root is gone after a reboot. That is normal.</string>
+    <string name="root_ok">Root active</string>
+    <string name="status_no_root">No root (values may look empty because the system restricts them)</string>
+    <string name="empty_value">(empty)</string>
+    <string name="applied">All four properties are set and verified. Reboot now?\n\nAfter reboot: Settings → Display &amp; brightness → Advanced textures → Visual style → Soft glass. Stacked Recents is in the Home screen settings.</string>
+    <string name="restored">Original values restored. Reboot now?</string>
+    <string name="verify_failed">Some properties did not change. Do not reboot yet; use \"Restore original values\" if needed.</string>
+    <string name="backup_failed">Could not back up the original values, so nothing was changed.</string>
+    <string name="no_backup">There is no backup of the original values yet.</string>
+    <string name="not_xiaomi">This is not a Xiaomi/Redmi/POCO device, so nothing was changed.</string>
+    <string name="confirm">This writes four persistent system properties. It is only confirmed on the POCO X7 Pro (OS4.0.1.0, EEA and Indonesia). On other devices it may do nothing or cause display problems. Back up important data first. Continue?</string>
+    <string name="remove">Remove tools</string>
+    <string name="remove_message">Removing the tools does not turn off the glass effect. To go back to the original settings, cancel and run \"Restore original values\" first, because that needs root.\n\nInstalled:\n%1$s\n\nAndroid will ask you to confirm each app.</string>
+    <string name="remove_all">Remove all</string>
+    <string name="remove_keep">Keep Glass Enabler</string>
+    <string name="remove_stopped">Removal stopped. The remaining apps were not removed.</string>
+    <string name="yes">Continue</string>
+    <string name="reboot">Reboot</string>
+    <string name="later">Later</string>
+    <string name="reboot_failed">Automatic reboot failed. Please reboot manually.</string>
+    <string name="open_failed">Could not open that screen.</string>
+</resources>
