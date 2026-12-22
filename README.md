@@ -1,5 +1,7 @@
 # Glass Enabler
 
+**English** | [Bahasa Indonesia](README.id.md)
+
 Enables **Soft Light Glass** and **Stacked Recents** on HyperOS 4. No PC, no permanent root.
 
 Confirmed on the **POCO X7 Pro**, HyperOS `OS4.0.1.0` (EEA and Indonesia), kernel
